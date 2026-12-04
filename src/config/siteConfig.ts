@@ -10,8 +10,8 @@ import { withUserConfig } from "../utils/config-overlay.ts";
  * 类型见 src/types/config.ts。
  */
 export const siteConfig: SiteConfig = withUserConfig("site", {
-	site: "https://nm123-9178.github.io/nm123-9178/",
-	base: "/",
+	site: "https://nm123-9178.github.io/",
+	base: "/nm123-9178",
 	title: "nm123 的小站",
 	subtitle: "67",
 	// 电脑端顶栏标题与导航内容区域："left" 左对齐，"center" 居中。
